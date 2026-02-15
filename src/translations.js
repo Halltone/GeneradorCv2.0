@@ -1,0 +1,162 @@
+export const translations = {
+  es: {
+    // Editor
+    editorTitle: "Editor de CV",
+    editorSubtitle: "Personaliza y reordena tus secciones.",
+    
+    // Botones
+    savePdf: "Guardar como PDF",
+    exportJson: "Exportar JSON",
+    importJson: "Importar JSON",
+    clearAll: "Limpiar todo",
+    addSection: " Agregar nueva sección",
+    addItem: "  Agregar",
+    deleteSection: "Eliminar sección",
+    deleteItem: "Eliminar elemento",
+    uploadPhoto: "Subir Foto",
+    shapeSquare: "Cuadrada",
+    shapeCircle: "Circular",
+    
+    // Info Personal (NUEVO)
+    personalInfoTitle: "Información Personal",
+    fullName: "Nombre Completo",
+    jobTitle: "Título Profesional",
+    email: "Correo electrónico",
+    phone: "Teléfono",
+    location: "Ubicación",
+    linkedin: "Usuario de LinkedIn",
+    github: "Usuario de GitHub",
+    
+    // Títulos de secciones
+    sectionTitles: {
+      summary: "Perfil profesional",
+      experience: "Experiencia laboral",
+      education: "Educación",
+      courses: "Cursos",
+      skills: "Habilidades",
+      languages: "Idiomas",
+      custom: "Nueva Sección"
+    },
+    
+    // Campos
+    position: "Cargo",
+    company: "Empresa",
+    startDate: "Fecha de inicio",
+    endDate: "Fecha de finalización",
+    description: "Descripción",
+    degree: "Carrera",
+    institution: "Institución",
+    courseName: "Nombre del curso",
+    date: "Fecha",
+    certification: "Certificación",
+    category: "Categoría",
+    skillsPlaceholder: "Escribe habilidades separadas por comas",
+    language: "Idioma",
+    level: "Nivel",
+    usage: "Uso",
+  },
+  
+  en: {
+    editorTitle: "CV Editor",
+    editorSubtitle: "Customize and reorder your sections.",
+    savePdf: "Save as PDF",
+    exportJson: "Export JSON",
+    importJson: "Import JSON",
+    clearAll: "Clear All",
+    addSection: "  Add new section",
+    addItem: "  Add",
+    deleteSection: "Delete section",
+    deleteItem: "Delete item",
+    uploadPhoto: "Upload Photo",
+    shapeSquare: "Square",
+    shapeCircle: "Circle",
+    
+    // Personal Info
+    personalInfoTitle: "Personal Information",
+    fullName: "Full Name",
+    jobTitle: "Professional Title",
+    email: "Email",
+    phone: "Phone",
+    location: "Location",
+    linkedin: "LinkedIn Username",
+    github: "GitHub Username",
+    
+    sectionTitles: {
+      summary: "Professional Summary",
+      experience: "Work Experience",
+      education: "Education",
+      courses: "Courses",
+      skills: "Skills",
+      languages: "Languages",
+      custom: "New Section"
+    },
+    
+    position: "Position",
+    company: "Company",
+    startDate: "Start Date",
+    endDate: "End Date",
+    description: "Description",
+    degree: "Degree",
+    institution: "Institution",
+    courseName: "Course Name",
+    date: "Date",
+    certification: "Certification",
+    category: "Category",
+    skillsPlaceholder: "Type skills separated by commas",
+    language: "Language",
+    level: "Level",
+    usage: "Usage",
+  },
+  
+  pt: {
+    editorTitle: "Editor de CV",
+    editorSubtitle: "Personalize e reordene suas seções.",
+    savePdf: "Salvar como PDF",
+    exportJson: "Exportar JSON",
+    importJson: "Importar JSON",
+    clearAll: "Limpar tudo",
+    addSection: "  Adicionar nova seção",
+    addItem: "  Adicionar",
+    deleteSection: "Excluir seção",
+    deleteItem: "Excluir item",
+    uploadPhoto: "Enviar Foto",
+    shapeSquare: "Quadrada",
+    shapeCircle: "Circular",
+    
+    // Personal Info
+    personalInfoTitle: "Informação Pessoal",
+    fullName: "Nome Completo",
+    jobTitle: "Título Profissional",
+    email: "E-mail",
+    phone: "Telefone",
+    location: "Localização",
+    linkedin: "Usuário do LinkedIn",
+    github: "Usuário do GitHub",
+    
+    sectionTitles: {
+      summary: "Perfil Profissional",
+      experience: "Experiência Profissional",
+      education: "Educação",
+      courses: "Cursos",
+      skills: "Habilidades",
+      languages: "Idiomas",
+      custom: "Nova Seção"
+    },
+    
+    position: "Cargo",
+    company: "Empresa",
+    startDate: "Data de início",
+    endDate: "Data de término",
+    description: "Descrição",
+    degree: "Curso",
+    institution: "Instituição",
+    courseName: "Nome do curso",
+    date: "Data",
+    certification: "Certificação",
+    category: "Categoria",
+    skillsPlaceholder: "Digite as habilidades separadas por vírgula",
+    language: "Idioma",
+    level: "Nível",
+    usage: "Uso",
+  }
+};
